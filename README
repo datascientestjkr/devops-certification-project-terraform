@@ -1,0 +1,23 @@
+## Requirements
+
+- Terraform Provider bgp/proxmox version 0.111
+- Credentials as environmental var´s on proxmox host
+
+--- 
+
+## Workflow
+
+- Download ubuntu cloud image on local host
+- creating empty VM
+- terraform - provider connects with vm via ssh agent
+- import the image inside the vm
+- tag the vm as template
+- create 4 clones from the vm-template
+
+---
+
+## Terraform Commands
+
+- terraform init 
+- terraform plan
+- terraform apply -parallelism=1 -auto-approve
