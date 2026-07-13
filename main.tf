@@ -94,8 +94,15 @@ resource "proxmox_virtual_environment_vm" "ubuntu_clone" {
     }
     ip_config {
       ipv4 {
-        address = "dhcp"
+        address = "51.158.200.${10 + count.index}/24"
+        gateway = "51.158.200.1"
       }
+    }
+    user_account {
+        username = "ubuntu"
+        keys = [
+            trimspace(file("/root/.ssh/id_rsa.pub"))
+        ]
     }
   }
 }
