@@ -95,7 +95,7 @@ resource "proxmox_virtual_environment_vm" "ubuntu_clone" {
     ip_config {
       ipv4 {
         address = "51.158.200.${10 + count.index}/24"
-        gateway = "51.158.200.1"
+        gateway = "51.158.200.52"
       }
     }
     user_account {
