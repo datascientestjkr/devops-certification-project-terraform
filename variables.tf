@@ -30,7 +30,7 @@ variable "cpu" {
 
 variable "memory" {
     type = number
-    default = 4096
+    default = 8192
 }
 
 variable "disk_size" {
